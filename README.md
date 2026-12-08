@@ -4,6 +4,10 @@
 
 I created the fork to translate the Simplified Chinese into Tradtional Chinese for personal preferances and uses. **(Yes it matters)**
 
+This book was published in Japanese, translated and re-published in Taiwan, translated again on the internet by[Yuri](https://github.com/YuriMiller), made into a markdown file by [CotardSyndrome](https://github.com/CotardSyndrome), then translated again into Traditional Chinese.
+
+How Ironic.
+
 The rest of the repository is exactly the same to [CotardSyndrome/CompleteSuicideManual-En](https://github.com/CotardSyndrome/CompleteSuicideManual-En).
 
 ## Preface from CotardSyndrome
