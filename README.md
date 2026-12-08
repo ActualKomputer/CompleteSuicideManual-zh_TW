@@ -1,5 +1,13 @@
 # The Complete Suicide Manual, English Translation
 
+## Tradtitional Chinese Translation 
+
+I created the fork to translate the Simplified Chinese into Tradtional Chinese for personal preferance and use. **(Yes it matters)**
+
+The rest of the repository is exactly the same to CotardSyndrome/CompleteSuicideManual-En.
+
+## Preface from CotardSyndrome
+
 English translation of "The Complete Suicide Manual", with annotations.
 
 The translation is based on the Taiwanese edition, but occasionally I had to refer to the Japanese edition to fix mistakes. There are plenty of mistakes in the Taiwanese edition, but I think I have caught most of them.
