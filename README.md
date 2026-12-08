@@ -1,12 +1,10 @@
-# The Complete Suicide Manual, English Translation
-
-## Tradtitional Chinese Translation 
+# The Complete Suicide Manual, Tradtitional Chinese Translation 
 
 I created the fork to translate the Simplified Chinese into Tradtional Chinese for personal preferances and uses. **(Yes it matters)**
 
 The rest of the repository is exactly the same to [CotardSyndrome/CompleteSuicideManual-En](https://github.com/CotardSyndrome/CompleteSuicideManual-En).
 
-## Preface from CotardSyndrome
+## Preface from CotardSyndrome: The Complete Suicide Manual, English Translation 
 
 English translation of "The Complete Suicide Manual", with annotations.
 
