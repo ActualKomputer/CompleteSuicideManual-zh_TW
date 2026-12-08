@@ -4,7 +4,7 @@
 
 I created the fork to translate the Simplified Chinese into Tradtional Chinese for personal preferance and use. **(Yes it matters)**
 
-The rest of the repository is exactly the same to CotardSyndrome/CompleteSuicideManual-En.
+The rest of the repository is exactly the same to [CotardSyndrome/CompleteSuicideManual-En](https://github.com/CotardSyndrome/CompleteSuicideManual-En).
 
 ## Preface from CotardSyndrome
 
