@@ -1,12 +1,16 @@
 # The Complete Suicide Manual, Tradtitional Chinese Translation 
 
-I created the fork to translate the Simplified Chinese into Tradtional Chinese for personal preferances and uses. **(Yes it matters)**
+This project is a complete markdown of the Traditional Chinese version of the Complete suicide manual. 
 
-This book was published in Japanese, translated and re-published in Taiwan, translated again on the internet by[Yuri](https://github.com/YuriMiller), made into a markdown file by [CotardSyndrome](https://github.com/CotardSyndrome), then translated again into Traditional Chinese.
+Since the Traditional Chinese version no longer avaliable, searching for it takes forever, this project is meant to make this read accessible to the ones who desires to read in Traditional Chinese.
 
-How Ironic.
+The [English](English) and [English_epub](English_epub) folders in repository is identical to [CotardSyndrome/CompleteSuicideManual-En](https://github.com/CotardSyndrome/CompleteSuicideManual-En).
 
-The rest of the repository is exactly the same to [CotardSyndrome/CompleteSuicideManual-En](https://github.com/CotardSyndrome/CompleteSuicideManual-En).
+## How the book became this version
+
+This book was published in Japanese, translated and re-published in Taiwan by Rena, translated to Simplified Chinese on the internet by [Yuri](https://github.com/YuriMiller), made into a markdown file and translated to English by [CotardSyndrome](https://github.com/CotardSyndrome) (by the way, wonderful work.), then translated again into Traditional Chinese.
+
+Such a long path just to retrieve one of the translated versions. How Ironic.
 
 ## Preface from CotardSyndrome: The Complete Suicide Manual, English Translation 
 
