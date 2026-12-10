@@ -16,4 +16,4 @@ You can find the Traditional Chinese verison in [here](https://github.com/Actual
 
 It is a direct translation of [the markdown of Yuri's version](https://github.com/ActualKomputer/CompleteSuicideManual-zh_TW/blob/master/Chinese/CompleteSuicideManual-Zh_CN.md) and doesn't have images.
 
-**This project is still under construction, it will likely a formatted similar to CotardSyndrome's markdown versions but in Traditional Chinese.**
+**This project is still under construction, it will likely be formatted similar to CotardSyndrome's markdown versions but in Traditional Chinese.**
